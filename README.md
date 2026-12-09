@@ -14,6 +14,7 @@ AI로 구체화하기 위한 아이디어 모음. 각 아이디어는 `카테고
 -->
 
 ### [ai-dev-tools](ai-dev-tools/)
+- [그룹웨어 업무 대행 에이전트 팀](ai-dev-tools/groupware-agent-team/README.md) — 그룹웨어(IMAP) MCP의 업무를 역할별 Claude CLI 에이전트가 분석·초안 작성하고 사람이 승인하는 에이전트 팀 (Claude API 없이 구독 로그인만 사용)
 - [Claude Code 무인 실행 설정](ai-dev-tools/permission-auto-approver/README.md) — 권한 요청은 전부 허용, 질문은 권장안으로 자동 응답하는 Claude Code 플러그인 (기본 꺼짐, 격리 환경 전용)
 
 ### [compliance](compliance/)
